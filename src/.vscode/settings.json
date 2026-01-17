@@ -1,0 +1,3 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/agentic-scaffold/python/.venv/bin/python"
+}
