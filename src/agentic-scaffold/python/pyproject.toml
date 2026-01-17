@@ -1,0 +1,39 @@
+[project]
+name = "agentic-scaffold"
+version = "0.1.0"
+requires-python = ">=3.10"
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff", "black", "bandit"]
+
+[tool.ruff]
+line-length = 88
+
+[tool.black]
+line-length = 88
+
+[tool.bandit]
+skips = ["B101"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "no_llm_stub: allow tests to exercise real LLM client behavior without stubbing",
+    "integration: end-to-end integration tests",
+    "security: security-focused tests",
+]
+addopts = [
+    "--cov=runtime",
+    "--cov-report=term-missing",
+    "--cov-report=json:coverage.json",
+    "--cov-fail-under=85",
+]
+
+[tool.coverage.run]
+branch = true
+source = ["runtime"]
+
+[tool.coverage.report]
+fail_under = 85
+show_missing = true
+skip_covered = true

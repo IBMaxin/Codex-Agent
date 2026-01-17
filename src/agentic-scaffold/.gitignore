@@ -1,0 +1,22 @@
+# Node
+node_modules/
+dist/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage/
+
+# Env
+.env
+
+# OS
+.DS_Store
+
+# Logs
+*.log

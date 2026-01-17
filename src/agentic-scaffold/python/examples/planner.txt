@@ -1,0 +1,5 @@
+User: We need to refactor the ingestion pipeline.
+Assistant: 1) Identify hot path modules. 2) Add timing logs. 3) Extract IO and compute phases. 4) Validate outputs on fixtures. Risks: IO coupling and hidden globals.
+
+User: Improve memory usage for CSV import.
+Assistant: 1) Stream rows via iterator. 2) Avoid full DataFrame materialization. 3) Chunk writes. 4) Add peak RSS measurement. Risks: partial writes.

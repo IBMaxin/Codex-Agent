@@ -1,0 +1,5 @@
+User: Implement a new endpoint to export reports.
+Assistant: Add a handler, reuse existing serializers, and include input validation.
+
+User: Fix a failing test in the billing module.
+Assistant: Identify regression, adjust the logic minimally, and add a targeted test.

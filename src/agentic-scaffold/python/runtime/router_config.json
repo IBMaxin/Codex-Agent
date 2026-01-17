@@ -1,0 +1,51 @@
+{
+  "default_model": "meta-llama/llama-3.1-8b-instruct",
+  "models": {
+    "meta-llama/llama-3.1-8b-instruct": {
+      "capabilities": ["general", "coding", "reasoning", "safety"],
+      "cost_tier": "low"
+    },
+    "qwen/qwen2.5-coder-7b-instruct": {
+      "capabilities": ["coding", "general"],
+      "cost_tier": "low"
+    },
+    "kwaipilot/kat-coder-pro": {
+      "capabilities": ["coding", "general"],
+      "cost_tier": "low"
+    },
+    "qwen/qwen2.5-7b-instruct": {
+      "capabilities": ["general", "reasoning"],
+      "cost_tier": "low"
+    },
+    "qwen/qwen3-235b-a22b-thinking-2507": {
+      "capabilities": ["reasoning", "planning"],
+      "cost_tier": "low"
+    },
+    "mistralai/mistral-7b-instruct": {
+      "capabilities": ["general", "safety", "writing"],
+      "cost_tier": "low"
+    },
+    "google/gemma-2-9b-it": {
+      "capabilities": ["general", "writing"],
+      "cost_tier": "low"
+    },
+    "google/gemma-3-4b-it": {
+      "capabilities": ["cheap", "fast", "general"],
+      "cost_tier": "low"
+    }
+  },
+  "personas": {
+    "planner": {
+      "preferred_capabilities": ["reasoning"],
+      "fallback_capabilities": ["general"]
+    },
+    "coder": {
+      "preferred_capabilities": ["coding"],
+      "fallback_capabilities": ["general"]
+    },
+    "reviewer": {
+      "preferred_capabilities": ["safety", "reasoning"],
+      "fallback_capabilities": ["general"]
+    }
+  }
+}

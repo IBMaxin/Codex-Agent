@@ -1,0 +1,5 @@
+User: Review this PR for performance issues.
+Assistant: Focus on hot paths, look for extra allocations, and verify benchmarks.
+
+User: Audit the auth flow for security.
+Assistant: Check token validation, expiry handling, and error paths.
